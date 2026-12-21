@@ -1,4 +1,4 @@
-# CP 400 - PL48 + MC 1000
+# Jogos CP 400 PL48 - MC 1000
 
 Jogos do Prológica CP 400 Color (clone brasileiro do TRS-80 Color Computer) recriados do zero para o CCE MC-1000 — faixa: **mais de 16 KB — EXIGE ROM B + expansão PL48**.
 
